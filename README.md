@@ -1,5 +1,6 @@
 # Cogito30
 - 현재 목표: 정보통신 && 정보보안 && AI && 어학(영어)
+- System Designer: Turn everything into a system.
 
 ## 2027 자격증 목표
 
